@@ -4,6 +4,7 @@
   if (!guide) return;
   const base = guide.dataset.guideFx;
   const config = {
+    IDR: {endpoint:'https://api.frankfurter.dev/v2/providers/ecb/rate/idr/jpy'},
     VND: {endpoint:'https://api.frankfurter.dev/v2/rate/vnd/jpy'}
   }[base];
   if (!config) return;
